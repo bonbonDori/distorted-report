@@ -7,7 +7,10 @@ import Image from 'next/image'
 import styles from './style.module.scss'
 
 export default function LiquidGlass() {
+  const [isHover, setIsHover] = React.useState(false)
+
   const handleClick = () => {
+    setIsHover(!isHover)
     console.log('测一下')
   }
 
